@@ -1,8 +1,8 @@
 # Rendered by packaging/scripts/render-cask.sh. Do not edit the
 # rendered file in the tap: the release workflow replaces it on every release.
 cask "splashboard" do
-  version "0.11.0"
-  sha256 "1e338dd4fdf339a1a9adafc1d797b23bfb7c425e5e6e7fcdcccb33f2b8db8a09"
+  version "0.12.0"
+  sha256 "cd0d41ebb9a1c97ef6ef8ec9027f70a7e876f0f40568dad0d7562b7e655632fd"
 
   url "https://github.com/arnavprabhu/splashboard/releases/download/v#{version}/Splashboard-#{version}.dmg"
   name "Splashboard"
